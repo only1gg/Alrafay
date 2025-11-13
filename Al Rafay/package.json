@@ -1,0 +1,22 @@
+{
+  "name": "al-rafay-academy",
+  "version": "1.0.0",
+  "description": "Premium online Quran learning platform for Al Rafay Academy",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "quran",
+    "education",
+    "online-learning",
+    "islamic-education"
+  ],
+  "author": "Al Rafay Academy",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
